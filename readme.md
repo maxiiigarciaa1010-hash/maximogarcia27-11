@@ -1,0 +1,6 @@
+# Proyecto de semaforo con arduino uno en wokwi
+* LED ROJO, VERDE Y AMARILLO
+* PROTOBOARD
+* ARDUINO UNO
+* CABLES DE CONEXION
+* 2 RESISTENCIAS DE 220 Ω
